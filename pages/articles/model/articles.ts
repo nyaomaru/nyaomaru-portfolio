@@ -1,5 +1,18 @@
 export const articles = [
   {
+    title:
+      'Which OpenAPI Codegen Should You Choose in 2026? 🤔 openapi-typescript vs Hey API vs Orval vs Kubb v5 🔥',
+    summary:
+      'A fresh comparison of four OpenAPI code generators, revisiting performance, generated output, and developer experience with a closer look at Kubb v5.',
+    url: 'https://dev.to/necoz/which-openapi-codegen-should-you-choose-in-2026-openapi-typescript-vs-hey-api-vs-orval-vs-kubb-m8c',
+  },
+  {
+    title: 'Cozy Bytes 🍺 | Rust::Who Owns the Cat? 🐈🦀',
+    summary:
+      'A friendly introduction to Rust ownership, moves, borrowing, and the borrow checker, explained with cats.',
+    url: 'https://dev.to/_yourbrainbuffer_/cozy-bytes-rustwho-owns-the-cat-13ch',
+  },
+  {
     title: 'Why I Rewrote type-tune from TypeScript to Rust 🦀',
     summary:
       'The story of rewriting type-tune from TypeScript to Rust, including the benefits of native binaries and faster execution, the role of AI, and the challenges of learning to maintain Rust code.',
