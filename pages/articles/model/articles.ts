@@ -1,5 +1,35 @@
 export const articles = [
   {
+    title: "is-kit Reached 200 Stars ⭐🎉 It's No Longer Just My Project!",
+    summary:
+      'Celebrating 200 GitHub stars for is-kit and its growth into a community project under the Necoz open-source organization.',
+    url: 'https://dev.to/necoz/is-kit-reached-200-stars-its-no-longer-just-my-project-4l5f',
+  },
+  {
+    title: '🍲 Welcome to the OSS Potluck Party! 🎉',
+    summary:
+      'Join the Necoz OSS Potluck Party to share an open-source GitHub project and discover what others are building.',
+    url: 'https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl',
+  },
+  {
+    title:
+      'Which OpenAPI Codegen Should You Choose in 2026? 🤔 openapi-typescript vs Hey API vs Orval vs Kubb v5 🔥',
+    summary:
+      'Revisiting four OpenAPI code generators, including the changes in Kubb v5 and production experience with Hey API.',
+    url: 'https://dev.to/necoz/which-openapi-codegen-should-you-choose-in-2026-openapi-typescript-vs-hey-api-vs-orval-vs-kubb-m8c',
+  },
+  {
+    title: 'Necoz Is Building a New House!! 🛸 All Cats, Follow Me!! 🐈🚀',
+    summary:
+      'Necoz announces a new home for its growing community to gather, share ideas, and build together.',
+    url: 'https://dev.to/necoz/necoz-is-building-a-new-house-all-cats-follow-me-530n',
+  },
+  {
+    title: 'Cozy Bytes 🍺 | Rust::Who Owns the Cat? 🐈🦀',
+    summary: 'Learn Rust ownership and moves through a friendly example involving a cat.',
+    url: 'https://dev.to/_yourbrainbuffer_/cozy-bytes-rustwho-owns-the-cat-13ch',
+  },
+  {
     title: 'Why I Rewrote type-tune from TypeScript to Rust 🦀',
     summary:
       'The story of rewriting type-tune from TypeScript to Rust, including the benefits of native binaries and faster execution, the role of AI, and the challenges of learning to maintain Rust code.',
