@@ -28,7 +28,7 @@
     "@tailwindcss/postcss": "^4.3.5",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "framer-motion": "^14.14.0",
+    "framer-motion": "^15.0.1",
     "is-kit": "^1.17.1",
     "isbot": "^5.2.5",
     "langchain": "^1.6.10",
