@@ -115,6 +115,13 @@ const Header = () => {
           </div>
           {/* Right: GitHub */}
           <div className='hidden sm:flex items-center gap-1'>
+            <a
+              rel='me'
+              href='https://mastodon.social/@nyaomaru'
+              className='px-2 text-sm text-foreground hover:text-primary/80 transition-colors'
+            >
+              Mastodon
+            </a>
             <MailTo />
             <GitHubLink />
             <LinkedInLink />
@@ -139,6 +146,13 @@ const Header = () => {
 
         <div className='relative h-full w-full pointer-events-none'>
           <div className={MOBILE_MENU_SOCIALS_CLASS_NAME}>
+            <a
+              rel='me'
+              href='https://mastodon.social/@nyaomaru'
+              className='px-2 text-sm text-foreground hover:text-primary/80 transition-colors'
+            >
+              Mastodon
+            </a>
             <div className={MOBILE_MENU_SOCIAL_ICON_SCALE_CLASS_NAME}>
               <MailTo iconSrc='/assets/icons/nyaomaru_web_icon_mail_mobile.svg' />
             </div>
