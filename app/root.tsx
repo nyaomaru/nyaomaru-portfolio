@@ -23,7 +23,7 @@ export const meta: MetaFunction = () => {
   const title = 'Nyaomaru Portfolio';
   const description =
     'Portfolio of Nyaomaru – A frontend engineer specializing in Vue, React, and TypeScript.';
-  const image = 'https://nyaomaru-portfolio.vercel.app/assets/nyaomaru_ogp.png';
+  const image = 'https://nyaomaru-portfolio.vercel.app/ogp.png';
   const url = 'https://nyaomaru-portfolio.vercel.app';
 
   return [
