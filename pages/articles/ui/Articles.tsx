@@ -21,6 +21,13 @@ const Articles = () => {
             className='block transition-transform hover:scale-105'
           >
             <Card className='h-full p-8 pt-12'>
+              <img
+                src={article.coverImage}
+                alt={`${article.title} cover`}
+                className='mb-6 aspect-video w-full rounded-md object-cover'
+                loading={index < 3 ? 'eager' : 'lazy'}
+                fetchPriority={index === 0 ? 'high' : 'auto'}
+              />
               <h2 className='text-xl font-semibold mb-3'>{article.title}</h2>
               <p className='text-sub'>{article.summary}</p>
             </Card>

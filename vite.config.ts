@@ -13,5 +13,7 @@ export default defineConfig({
   ssr: {
     // Vercel's Node File Trace omits this deep import when the packages are external.
     noExternal: ['@langchain/openai', 'openai'],
+    // Let Node load OpenAI's CommonJS deep imports directly during SSR.
+    external: ['openai'],
   },
 });
