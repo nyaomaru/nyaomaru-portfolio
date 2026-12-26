@@ -7,6 +7,38 @@ type Article = {
 
 export const articles: Article[] = [
   {
+    title: 'is-kit Reached 300 Stars ⭐🎉 100+ Stars in Just One Month?!',
+    summary:
+      'Celebrating is-kit reaching 300 GitHub stars, with more than 100 added in one month, and reflecting on the community and ecosystem behind its growth.',
+    url: 'https://dev.to/necoz/is-kit-reached-300-stars-100-stars-in-just-one-month-31oe',
+    coverImage:
+      'https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faejdwk5v80648tlxttu0.gif',
+  },
+  {
+    title: 'Welcome to Our New Necoz Secret Home!! 🏠🐈🎉',
+    summary:
+      'Introducing Necoz’s new Astro-powered home, with an office for open-source work, a lounge for the DEV community, and secret rooms to explore.',
+    url: 'https://dev.to/necoz/welcome-to-our-new-necoz-secret-home-52f1',
+    coverImage:
+      'https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnu8trzj00y8o8q0jy7qm.gif',
+  },
+  {
+    title: 'is-kit Joins Standard Schema!!! 🎉🐈🚪',
+    summary:
+      'is-kit now supports the Standard Schema interface without adding a dependency, making its composable TypeScript guards interoperable with schema-aware tools.',
+    url: 'https://dev.to/necoz/is-kit-joins-standard-schema-5o4',
+    coverImage:
+      'https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsx6rkw2iryg5xd54oe41.gif',
+  },
+  {
+    title: 'OSS Potluck Party Winner Is... 🏆🐈',
+    summary:
+      'Usama Sadiq’s OSSvitals won Necoz’s first OSS Potluck Party and led to a dedicated dashboard for exploring the community’s open-source activity and repository health.',
+    url: 'https://dev.to/necoz/oss-potluck-party-winner-is-2i91',
+    coverImage:
+      'https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fb56wpxvi8bmfk8gvic7q.gif',
+  },
+  {
     title: 'Cozy Bytes 🍺 | Rust::How Long Can I Borrow Your Cat? 🐈🦀',
     summary:
       'Learn how scope, lifetimes, and the last use of a reference affect borrowing in Rust, with cats as examples.',
