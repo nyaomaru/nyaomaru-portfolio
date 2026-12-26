@@ -1,15 +1,15 @@
 import type { MetaFunction } from 'react-router';
 import { hasKey } from 'is-kit';
-import { Articles } from '@/pages/articles';
+import { Top } from '@/pages/top';
 
 export const meta: MetaFunction = ({ matches }) => {
   const rootMeta = matches.find((m) => m.id === 'root')?.meta ?? [];
-  const newTitle = { title: 'Articles - Nyaomaru' };
+  const newTitle = { title: 'Top - Nyaomaru' };
   const hasTitle = hasKey('title');
 
   return [newTitle, ...rootMeta.filter((tag) => !hasTitle(tag))];
 };
 
 export default function TopRoute() {
-  return <Articles />;
+  return <Top />;
 }
