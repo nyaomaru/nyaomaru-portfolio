@@ -11,7 +11,7 @@ const Articles = () => {
           className='h-6 w-auto'
         />
       </h1>
-      <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-7xl mx-auto'>
+      <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-[1600px] mx-auto'>
         {articles.map((article, index) => (
           <a
             key={index}
@@ -24,7 +24,7 @@ const Articles = () => {
               <img
                 src={article.coverImage}
                 alt={`${article.title} cover`}
-                className='mb-6 aspect-video w-full rounded-md object-cover'
+                className='mb-6 aspect-[1000/420] w-full rounded-md object-contain'
                 loading={index < 3 ? 'eager' : 'lazy'}
                 fetchPriority={index === 0 ? 'high' : 'auto'}
               />

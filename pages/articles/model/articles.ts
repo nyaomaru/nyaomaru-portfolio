@@ -119,6 +119,14 @@ export const articles: Article[] = [
       'https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4e22zmzbxuhu45eirnzb.gif',
   },
   {
+    title: 'Trick or Type Guard? Surviving `unknown` with is-kit 🎃',
+    summary:
+      'A Halloween-themed TypeScript adventure showing how is-kit guards validate unknown values and help avoid unsafe any.',
+    url: 'https://dev.to/nyaomaru/trick-or-type-guard-surviving-unknown-with-is-kit-4oc2',
+    coverImage:
+      'https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fedxqob3qk61zkrn9sudb.gif',
+  },
+  {
     title: 'Meet Necoz! 😸 Small. Simple. Useful.',
     summary:
       'Introducing Necoz, a welcoming open-source community building small, simple, and useful tools together, starting with is-kit and changelog-bot.',
