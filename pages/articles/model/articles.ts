@@ -7,6 +7,12 @@ type Article = {
 
 export const articles: Article[] = [
   {
+    title: 'Portfolio: Museum Night',
+    summary: 'A portfolio project inspired by Museum Night, shared on DEV Community.',
+    url: 'https://dev.to/necoz/portfolio-museum-night-4jhp',
+    coverImage: '/ogp.png',
+  },
+  {
     title: 'is-kit Reached 300 Stars ⭐🎉 100+ Stars in Just One Month?!',
     summary:
       'Celebrating is-kit reaching 300 GitHub stars, with more than 100 added in one month, and reflecting on the community and ecosystem behind its growth.',
