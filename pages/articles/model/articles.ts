@@ -7,6 +7,14 @@ type Article = {
 
 export const articles: Article[] = [
   {
+    title: 'changelog-bot v1.0.0 Is Here!! 🎉🤖',
+    summary:
+      'Celebrating the first major release of changelog-bot and the contributors who helped build its changelog automation.',
+    url: 'https://dev.to/necoz/changelog-bot-v100-is-here-1gcl',
+    coverImage:
+      'https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd26d17is4xtxta6d6erw.gif',
+  },
+  {
     title: 'Portfolio: Museum Night',
     summary: 'A portfolio project inspired by Museum Night, shared on DEV Community.',
     url: 'https://dev.to/necoz/portfolio-museum-night-4jhp',
@@ -116,6 +124,14 @@ export const articles: Article[] = [
     url: 'https://dev.to/necoz/meet-type-tune-give-your-typescript-types-a-better-home-1p6l',
     coverImage:
       'https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnmpfwlsvrtynp0s1lm59.gif',
+  },
+  {
+    title: 'Cat Mutilation Successful!! 🛸 Welcome New Members!! 🐈🎉',
+    summary:
+      'Necoz welcomes 28 new members and celebrates contributors and their work across its open-source projects.',
+    url: 'https://dev.to/necoz/cat-mutilation-successful-welcome-new-members-4bj4',
+    coverImage:
+      'https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6gxz9dnt2ges3ky0jtpb.gif',
   },
   {
     title: 'Necoz Has a New Home on DEV! 🐈🎉',
