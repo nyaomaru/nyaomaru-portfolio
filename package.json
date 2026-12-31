@@ -17,7 +17,7 @@
     "fmt:check": "oxfmt --check --ignore-path .gitignore --ignore-path .oxfmtignore ."
   },
   "dependencies": {
-    "@fontsource-variable/source-sans-3": "^5.3.2",
+    "@fontsource-variable/source-sans-3": "^6.0.1",
     "@langchain/classic": "1.0.68",
     "@langchain/core": "^1.5.7",
     "@langchain/openai": "1.9.1",
