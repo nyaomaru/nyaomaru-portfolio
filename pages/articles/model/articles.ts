@@ -10,7 +10,8 @@ export const articles: Article[] = [
     title: 'Portfolio: Museum Night',
     summary: 'A portfolio project inspired by Museum Night, shared on DEV Community.',
     url: 'https://dev.to/necoz/portfolio-museum-night-4jhp',
-    coverImage: '/ogp.png',
+    coverImage:
+      'https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5tx7vspzdrqxiyu8fi9k.gif',
   },
   {
     title: 'is-kit Reached 300 Stars ⭐🎉 100+ Stars in Just One Month?!',
